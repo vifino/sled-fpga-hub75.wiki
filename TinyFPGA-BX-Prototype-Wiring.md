@@ -15,18 +15,18 @@ Many thanks for the two TinyFPGA BX prototypes!
 
 ```
      HUB75 - TinyFPGA
-       CLK - 11
-       LAT - 12
-        OE - 13
-        R1 - 14
-        R2 - 15
-        G1 - 16
-        G2 - 17
-        B1 - 18
-        B2 - 19
-         A - 20
-         B - 21
-         C - 22
-         D - 23
+       LAT - 11
+         D - 12
+         B - 13
+        G2 - 14
+        G1 - 15
+       OE- - 16
+       CLK - 17
+         C - 18
+         A - 19
+        B2 - 20
+        R2 - 21
+        B1 - 22
+        R1 - 23
 ```
 
