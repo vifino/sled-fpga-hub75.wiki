@@ -9,8 +9,8 @@ Many thanks for the two TinyFPGA BX prototypes!
        RPI - TinyFPGA
        GND - G
    SPI CLK - 1
-    SPI SS - 2
-  SPI MOSI - 3
+  SPI MOSI - 2
+    SPI SS - 3
 ```
 
 ```
